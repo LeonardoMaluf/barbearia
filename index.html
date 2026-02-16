@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H7 Barbearia</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description"
+        content=" h7 barbearia - Corte masculino, barba e estilo. Agende seu horario pelo WhatsApp." />
+
+</head>
+
+<body>
+
+    <header>
+        <h1>H7 Barbearia</h1>
+        <p>Corte masculino, barba e estilo - atendimento profissional.</p>
+        <a href="#agendamento" class="btn-primary">Agende seu horário pelo WhatsApp</a>
+    </header>
+
+    <section>
+        <h2>serviços oferecidos</h2>
+        <div class="servicos">
+            <div class="card">
+                <h3>corte masculino</h3><span>R$ 40</span>
+            </div>
+            <div class="card">
+                <h3>Barba</h3><span>R$ 30</span>
+            </div>
+            <div class="card">
+                <h3>Corte + Barba</h3><span>R$ 65</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Nosso trabalho</h2>
+        <div class="galeria">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1" />
+            <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186" />
+        </div>
+    </section>
+
+    <section id="agendamento">
+        <h2>Agende seu horário</h2>
+        <form id="agendamentoForm">
+            <label>nome</label>
+            <input type="text" id="nome" required />
+
+            <label>Serviços</label>
+            <select id="servico" required>
+                <option value="corte">Corte masculino</option>
+                <option value="barba">Barba</option>
+                <option value="corte e barba">Corte + Barba</option>
+            </select>
+
+            <label>Data</label>
+            <input type="date" id="data" required />
+
+            <label>Horário</label>
+            <input type="time" id="hora" required />
+
+            <button type="submit">confirmar no WhatsApp</button>
+        </form>
+    </section>
+
+    <section>
+        <h2> Onde Estammos?</h2>
+        <iframe src="https://maps.app.goo.gl/X6hNvyz3Q6Yvquw57">
+
+        </iframe>
+    </section>
+
+    <footer>
+        <p>© 2024 H7 Barbearia. atendimento via WhatsApp.</p>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/5562994207933" target=" _blank">Agende pelo WhatsApp</a>
+
+    <!--JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+
+</html>
